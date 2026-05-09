@@ -1,0 +1,1 @@
+Stock Data ValidatorThis Python script automates the process of validating stock data. It checks for missing values and logical errors (like negative volume) and sorts data into "success" and "quarantine" folders.Features:Data validation using PandasAutomatic folder setupLogical error detection
